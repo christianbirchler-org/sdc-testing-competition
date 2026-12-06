@@ -1,0 +1,9 @@
+{
+  "version": "3.0.0",
+  "architecture": "3-Fold SE-Dilated-ResConv1d + 2-Layer Pre-Norm Multi-Head Transformer + BiGRU (Multi-Threshold ONNX)",
+  "in_features": 76,
+  "oob_thresholds": [0.5, 0.35, 0.25],
+  "calibrated_thresholds": [0.45, 0.56, 0.58],
+  "w_road": 0.72,
+  "w_loc": 0.55
+}
