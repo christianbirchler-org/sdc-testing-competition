@@ -1,0 +1,29 @@
+# The competition tool: everything in tool/ is what we submit.
+# Runtime dependencies only. Versions are pinned to the ones the official
+# evaluator uses (tools/minimizers/tool_evaluator/requirements.txt upstream),
+# so shapely/GEOS give bit-identical geometry and gRPC behaves identically.
+[project]
+name = "sdc-minimizer"
+version = "1.2.0"
+description = "CurveCut: intra-scenario test minimizer for the SDC Testing Competition 2027 (ICST 2027)."
+readme = "README.md"
+license = "GPL-3.0-or-later"
+license-files = ["LICENSE.md"]
+requires-python = ">=3.12"
+dependencies = [
+  "click==8.5.0",
+  "grpcio==1.85.0",
+  "numpy==2.5.4",
+  "protobuf==7.36.2",
+  "shapely==2.2.0",
+]
+
+[project.scripts]
+sdc-minimizer = "sdc_minimizer.cli:main"
+
+[build-system]
+requires = ["hatchling==1.33.0"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/sdc_minimizer"]
