@@ -1,0 +1,8 @@
+# The Docker build context is tool/ (not the repository root), so this file
+# lives here. Only requirements.lock, LICENSE.md and src/ are copied into the
+# image; this keeps caches out of the context and out of the layer hashes.
+**/__pycache__
+**/*.py[cod]
+**/*.egg-info
+.pytest_cache
+.ruff_cache
