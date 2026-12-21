@@ -1,0 +1,17 @@
+**
+!requirements.txt
+!LICENSE.md
+!packaging/
+packaging/*
+!packaging/linux-amd64.lock
+!packaging/DEPENDENCIES.md
+!server.py
+!interface_2027.proto
+!interface_2027_pb2.py
+!interface_2027_pb2_grpc.py
+!learner/
+learner/*
+!learner/__init__.py
+!learner/features.py
+!learner/geometry.py
+!learner/survival.py
