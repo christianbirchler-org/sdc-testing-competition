@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.venv/
+*.bson
+*.npz
+*.tgz
+*.tar.gz
+build/
+dist/
+scratch/
+.env

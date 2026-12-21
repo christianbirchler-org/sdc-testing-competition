@@ -1,0 +1,6 @@
+-r requirements.txt
+grpcio-tools==1.85.0
+click==8.5.0
+pymongo==4.19.0
+dnspython==2.9.0
+setuptools==84.2.1

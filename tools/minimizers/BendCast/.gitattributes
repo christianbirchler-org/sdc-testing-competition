@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.png binary
+# Preserve the original interface schema, including its trailing blank line.
+interface_2027.proto whitespace=-blank-at-eof
