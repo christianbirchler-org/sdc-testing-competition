@@ -1,1 +1,79 @@
-ZnJvbSBnb29nbGUucHJvdG9idWYuaW50ZXJuYWwgaW1wb3J0IGNvbnRhaW5lcnMgYXMgX2NvbnRhaW5lcnMNCmZyb20gZ29vZ2xlLnByb3RvYnVmIGltcG9ydCBkZXNjcmlwdG9yIGFzIF9kZXNjcmlwdG9yDQpmcm9tIGdvb2dsZS5wcm90b2J1ZiBpbXBvcnQgbWVzc2FnZSBhcyBfbWVzc2FnZQ0KZnJvbSBjb2xsZWN0aW9ucy5hYmMgaW1wb3J0IEl0ZXJhYmxlIGFzIF9JdGVyYWJsZSwgTWFwcGluZyBhcyBfTWFwcGluZw0KZnJvbSB0eXBpbmcgaW1wb3J0IENsYXNzVmFyIGFzIF9DbGFzc1ZhciwgT3B0aW9uYWwgYXMgX09wdGlvbmFsLCBVbmlvbiBhcyBfVW5pb24NCg0KREVTQ1JJUFRPUjogX2Rlc2NyaXB0b3IuRmlsZURlc2NyaXB0b3INCg0KY2xhc3MgRW1wdHkoX21lc3NhZ2UuTWVzc2FnZSk6DQogICAgX19zbG90c19fID0gKCkNCiAgICBkZWYgX19pbml0X18oc2VsZikgLT4gTm9uZTogLi4uDQoNCmNsYXNzIE5hbWVSZXBseShfbWVzc2FnZS5NZXNzYWdlKToNCiAgICBfX3Nsb3RzX18gPSAoIm5hbWUiLCkNCiAgICBOQU1FX0ZJRUxEX05VTUJFUjogX0NsYXNzVmFyW2ludF0NCiAgICBuYW1lOiBzdHINCiAgICBkZWYgX19pbml0X18oc2VsZiwgbmFtZTogX09wdGlvbmFsW3N0cl0gPSAuLi4pIC0+IE5vbmU6IC4uLg0KDQpjbGFzcyBJbml0aWFsaXphdGlvblJlcGx5KF9tZXNzYWdlLk1lc3NhZ2UpOg0KICAgIF9fc2xvdHNfXyA9ICgib2siLCkNCiAgICBPS19GSUVMRF9OVU1CRVI6IF9DbGFzc1ZhcltpbnRdDQogICAgb2s6IGJvb2wNCiAgICBkZWYgX19pbml0X18oc2VsZiwgb2s6IF9PcHRpb25hbFtib29sXSA9IC4uLikgLT4gTm9uZTogLi4uDQoNCmNsYXNzIE1pbmltaXphdGlvblJlcGx5KF9tZXNzYWdlLk1lc3NhZ2UpOg0KICAgIF9fc2xvdHNfXyA9ICgidGVzdElkIiwgInJvYWRQb2ludCIpDQogICAgVEVTVElEX0ZJRUxEX05VTUJFUjogX0NsYXNzVmFyW2ludF0NCiAgICBST0FEUE9JTlRfRklFTERfTlVNQkVSOiBfQ2xhc3NWYXJbaW50XQ0KICAgIHRlc3RJZDogc3RyDQogICAgcm9hZFBvaW50OiBpbnQNCiAgICBkZWYgX19pbml0X18oc2VsZiwgdGVzdElkOiBfT3B0aW9uYWxbc3RyXSA9IC4uLiwgcm9hZFBvaW50OiBfT3B0aW9uYWxbaW50XSA9IC4uLikgLT4gTm9uZTogLi4uDQoNCmNsYXNzIFNEQ1Rlc3RFeGVjdXRpb24oX21lc3NhZ2UuTWVzc2FnZSk6DQogICAgX19zbG90c19fID0gKCJ0ZXN0Q2FzZSIsICJ0cmFqZWN0b3J5IiwgImhhc0ZhaWxlZCIpDQogICAgVEVTVENBU0VfRklFTERfTlVNQkVSOiBfQ2xhc3NWYXJbaW50XQ0KICAgIFRSQUpFQ1RPUllfRklFTERfTlVNQkVSOiBfQ2xhc3NWYXJbaW50XQ0KICAgIEhBU0ZBSUxFRF9GSUVMRF9OVU1CRVI6IF9DbGFzc1ZhcltpbnRdDQogICAgdGVzdENhc2U6IFNEQ1Rlc3RDYXNlDQogICAgdHJhamVjdG9yeTogU0RDVHJhamVjdG9yeQ0KICAgIGhhc0ZhaWxlZDogYm9vbA0KICAgIGRlZiBfX2luaXRfXyhzZWxmLCB0ZXN0Q2FzZTogX09wdGlvbmFsW19VbmlvbltTRENUZXN0Q2FzZSwgX01hcHBpbmddXSA9IC4uLiwgdHJhamVjdG9yeTogX09wdGlvbmFsW19VbmlvbltTRENUcmFqZWN0b3J5LCBfTWFwcGluZ11dID0gLi4uLCBoYXNGYWlsZWQ6IF9PcHRpb25hbFtib29sXSA9IC4uLikgLT4gTm9uZTogLi4uDQoNCmNsYXNzIFNEQ1Rlc3RDYXNlKF9tZXNzYWdlLk1lc3NhZ2UpOg0KICAgIF9fc2xvdHNfXyA9ICgidGVzdElkIiwgInJvYWRQb2ludHMiKQ0KICAgIFRFU1RJRF9GSUVMRF9OVU1CRVI6IF9DbGFzc1ZhcltpbnRdDQogICAgUk9BRFBPSU5UU19GSUVMRF9OVU1CRVI6IF9DbGFzc1ZhcltpbnRdDQogICAgdGVzdElkOiBzdHINCiAgICByb2FkUG9pbnRzOiBfY29udGFpbmVycy5SZXBlYXRlZENvbXBvc2l0ZUZpZWxkQ29udGFpbmVyW1JvYWRQb2ludF0NCiAgICBkZWYgX19pbml0X18oc2VsZiwgdGVzdElkOiBfT3B0aW9uYWxbc3RyXSA9IC4uLiwgcm9hZFBvaW50czogX09wdGlvbmFsW19JdGVyYWJsZVtfVW5pb25bUm9hZFBvaW50LCBfTWFwcGluZ11dXSA9IC4uLikgLT4gTm9uZTogLi4uDQoNCmNsYXNzIFJvYWRQb2ludChfbWVzc2FnZS5NZXNzYWdlKToNCiAgICBfX3Nsb3RzX18gPSAoInNlcXVlbmNlTnVtYmVyIiwgIngiLCAieSIpDQogICAgU0VRVUVOQ0VOVU1CRVJfRklFTERfTlVNQkVSOiBfQ2xhc3NWYXJbaW50XQ0KICAgIFhfRklFTERfTlVNQkVSOiBfQ2xhc3NWYXJbaW50XQ0KICAgIFlfRklFTERfTlVNQkVSOiBfQ2xhc3NWYXJbaW50XQ0KICAgIHNlcXVlbmNlTnVtYmVyOiBpbnQNCiAgICB4OiBmbG9hdA0KICAgIHk6IGZsb2F0DQogICAgZGVmIF9faW5pdF9fKHNlbGYsIHNlcXVlbmNlTnVtYmVyOiBfT3B0aW9uYWxbaW50XSA9IC4uLiwgeDogX09wdGlvbmFsW2Zsb2F0XSA9IC4uLiwgeTogX09wdGlvbmFsW2Zsb2F0XSA9IC4uLikgLT4gTm9uZTogLi4uDQoNCmNsYXNzIFNEQ1RyYWplY3RvcnkoX21lc3NhZ2UuTWVzc2FnZSk6DQogICAgX19zbG90c19fID0gKCJ0ZXN0SWQiLCAic2VxdWVuY2VOdW1iZXIiLCAidHJhamVjdG9yeVBvaW50cyIpDQogICAgVEVTVElEX0ZJRUxEX05VTUJFUjogX0NsYXNzVmFyW2ludF0NCiAgICBTRVFVRU5DRU5VTUJFUl9GSUVMRF9OVU1CRVI6IF9DbGFzc1ZhcltpbnRdDQogICAgVFJBSkVDVE9SWVBPSU5UU19GSUVMRF9OVU1CRVI6IF9DbGFzc1ZhcltpbnRdDQogICAgdGVzdElkOiBzdHINCiAgICBzZXF1ZW5jZU51bWJlcjogaW50DQogICAgdHJhamVjdG9yeVBvaW50czogX2NvbnRhaW5lcnMuUmVwZWF0ZWRDb21wb3NpdGVGaWVsZENvbnRhaW5lcltUcmFqZWN0b3J5UG9pbnRdDQogICAgZGVmIF9faW5pdF9fKHNlbGYsIHRlc3RJZDogX09wdGlvbmFsW3N0cl0gPSAuLi4sIHNlcXVlbmNlTnVtYmVyOiBfT3B0aW9uYWxbaW50XSA9IC4uLiwgdHJhamVjdG9yeVBvaW50czogX09wdGlvbmFsW19JdGVyYWJsZVtfVW5pb25bVHJhamVjdG9yeVBvaW50LCBfTWFwcGluZ11dXSA9IC4uLikgLT4gTm9uZTogLi4uDQoNCmNsYXNzIFRyYWplY3RvcnlQb2ludChfbWVzc2FnZS5NZXNzYWdlKToNCiAgICBfX3Nsb3RzX18gPSAoInNlcXVlbmNlTnVtYmVyIiwgIngiLCAieSIpDQogICAgU0VRVUVOQ0VOVU1CRVJfRklFTERfTlVNQkVSOiBfQ2xhc3NWYXJbaW50XQ0KICAgIFhfRklFTERfTlVNQkVSOiBfQ2xhc3NWYXJbaW50XQ0KICAgIFlfRklFTERfTlVNQkVSOiBfQ2xhc3NWYXJbaW50XQ0KICAgIHNlcXVlbmNlTnVtYmVyOiBpbnQNCiAgICB4OiBmbG9hdA0KICAgIHk6IGZsb2F0DQogICAgZGVmIF9faW5pdF9fKHNlbGYsIHNlcXVlbmNlTnVtYmVyOiBfT3B0aW9uYWxbaW50XSA9IC4uLiwgeDogX09wdGlvbmFsW2Zsb2F0XSA9IC4uLiwgeTogX09wdGlvbmFsW2Zsb2F0XSA9IC4uLikgLT4gTm9uZTogLi4uDQo=
+from google.protobuf.internal import containers as _containers
+from google.protobuf import descriptor as _descriptor
+from google.protobuf import message as _message
+from collections.abc import Iterable as _Iterable, Mapping as _Mapping
+from typing import ClassVar as _ClassVar, Optional as _Optional, Union as _Union
+
+DESCRIPTOR: _descriptor.FileDescriptor
+
+class Empty(_message.Message):
+    __slots__ = ()
+    def __init__(self) -> None: ...
+
+class NameReply(_message.Message):
+    __slots__ = ("name",)
+    NAME_FIELD_NUMBER: _ClassVar[int]
+    name: str
+    def __init__(self, name: _Optional[str] = ...) -> None: ...
+
+class InitializationReply(_message.Message):
+    __slots__ = ("ok",)
+    OK_FIELD_NUMBER: _ClassVar[int]
+    ok: bool
+    def __init__(self, ok: _Optional[bool] = ...) -> None: ...
+
+class MinimizationReply(_message.Message):
+    __slots__ = ("testId", "roadPoint")
+    TESTID_FIELD_NUMBER: _ClassVar[int]
+    ROADPOINT_FIELD_NUMBER: _ClassVar[int]
+    testId: str
+    roadPoint: int
+    def __init__(self, testId: _Optional[str] = ..., roadPoint: _Optional[int] = ...) -> None: ...
+
+class SDCTestExecution(_message.Message):
+    __slots__ = ("testCase", "trajectory", "hasFailed")
+    TESTCASE_FIELD_NUMBER: _ClassVar[int]
+    TRAJECTORY_FIELD_NUMBER: _ClassVar[int]
+    HASFAILED_FIELD_NUMBER: _ClassVar[int]
+    testCase: SDCTestCase
+    trajectory: SDCTrajectory
+    hasFailed: bool
+    def __init__(self, testCase: _Optional[_Union[SDCTestCase, _Mapping]] = ..., trajectory: _Optional[_Union[SDCTrajectory, _Mapping]] = ..., hasFailed: _Optional[bool] = ...) -> None: ...
+
+class SDCTestCase(_message.Message):
+    __slots__ = ("testId", "roadPoints")
+    TESTID_FIELD_NUMBER: _ClassVar[int]
+    ROADPOINTS_FIELD_NUMBER: _ClassVar[int]
+    testId: str
+    roadPoints: _containers.RepeatedCompositeFieldContainer[RoadPoint]
+    def __init__(self, testId: _Optional[str] = ..., roadPoints: _Optional[_Iterable[_Union[RoadPoint, _Mapping]]] = ...) -> None: ...
+
+class RoadPoint(_message.Message):
+    __slots__ = ("sequenceNumber", "x", "y")
+    SEQUENCENUMBER_FIELD_NUMBER: _ClassVar[int]
+    X_FIELD_NUMBER: _ClassVar[int]
+    Y_FIELD_NUMBER: _ClassVar[int]
+    sequenceNumber: int
+    x: float
+    y: float
+    def __init__(self, sequenceNumber: _Optional[int] = ..., x: _Optional[float] = ..., y: _Optional[float] = ...) -> None: ...
+
+class SDCTrajectory(_message.Message):
+    __slots__ = ("testId", "sequenceNumber", "trajectoryPoints")
+    TESTID_FIELD_NUMBER: _ClassVar[int]
+    SEQUENCENUMBER_FIELD_NUMBER: _ClassVar[int]
+    TRAJECTORYPOINTS_FIELD_NUMBER: _ClassVar[int]
+    testId: str
+    sequenceNumber: int
+    trajectoryPoints: _containers.RepeatedCompositeFieldContainer[TrajectoryPoint]
+    def __init__(self, testId: _Optional[str] = ..., sequenceNumber: _Optional[int] = ..., trajectoryPoints: _Optional[_Iterable[_Union[TrajectoryPoint, _Mapping]]] = ...) -> None: ...
+
+class TrajectoryPoint(_message.Message):
+    __slots__ = ("sequenceNumber", "x", "y")
+    SEQUENCENUMBER_FIELD_NUMBER: _ClassVar[int]
+    X_FIELD_NUMBER: _ClassVar[int]
+    Y_FIELD_NUMBER: _ClassVar[int]
+    sequenceNumber: int
+    x: float
+    y: float
+    def __init__(self, sequenceNumber: _Optional[int] = ..., x: _Optional[float] = ..., y: _Optional[float] = ...) -> None: ...

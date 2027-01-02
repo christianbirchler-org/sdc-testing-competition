@@ -1,1 +1,41 @@
-IyBMYW5lQ3V0Mjcg4oCUIElFRUUgSUNTVCAyMDI3IFNEQyBUZXN0aW5nIENvbXBldGl0aW9uIChJbnRyYS1TY2VuYXJpbyBUZXN0IENhc2UgTWluaW1pemF0aW9uKQoKKipMYW5lQ3V0MjcqKiBpcyBhbiBvZmZsaW5lLCBkZXRlcm1pbmlzdGljLCBwaHlzaWNzLWd1aWRlZCBkaXNjcmV0ZS10aW1lIHN1cnZpdmFsIGFuZCBsb2NhbGl6YXRpb24gbWluaW1pemVyIGZvciB0aGUgSUVFRSBJQ1NUIDIwMjcgU2VsZi1Ecml2aW5nIENhciAoU0RDKSBUZXN0aW5nIENvbXBldGl0aW9uIChgdG9vbHMvbWluaW1pemVycy9pbnRlcmZhY2VfMjAyNy5wcm90b2ApLgoKIyMgQXJjaGl0ZWN0dXJlIE92ZXJ2aWV3CgoxLiAqKlZlY3Rvcml6ZWQgUm9hZCBQaHlzaWNzICYgT2ZmaWNpYWwgR2VvbWV0cnkgRmVhdHVyZXMgKGBsYW5lY3V0MjcvcGh5c2ljcy5weWApKio6IEV4dHJhY3RzIDExMiBhcmMtbGVuZ3RoIHBoeXNpY2FsIGFuZCBkdWFsLXJlZ2ltZSBraW5lbWF0aWMgZmVhdHVyZXMgcGVyIHJvYWQgcG9pbnQsIGV4cGxpY2l0bHkgaW5jb3Jwb3JhdGluZyBCZWFtTkcudGVjaCByaWdodC1sYW5lIGluc2lkZSByYWRpdXMgdGlnaHRlbmluZyAoYFIgLSAyLjVtYCksIGN1cnZhdHVyZS1zcGVlZCBidWlsZHVwIHdpdGggfjdtIGV4ZWN1dGlvbiBsYWcsIGFuZCB0aGUgb2ZmaWNpYWwgYXhpcy1hbGlnbmVkIGAybSB4IDJtYCB2ZWhpY2xlIGJveCBvcmllbnRhdGlvbiB3aWR0aCAoYHxjb3Mgzrh8ICsgfHNpbiDOuHxgKS4KMi4gKiozLUhlYWQgRGVuc2UgVHJhamVjdG9yeSBTdXJyb2dhdGUgKyBEaXNjcmV0ZS1UaW1lIFN1cnZpdmFsIExvY2FsaXplciAoYGxhbmVjdXQyNy9tb2RlbC5weWApKio6CiAgIC0gKipTdGFnZSAxKio6IFRocmVlIExpZ2h0R0JNIHJlZ3Jlc3NvcnMgcHJlZGljdCBwZXItcG9pbnQgZGVuc2Ugb3V0LW9mLWJvdW5kcyBwcm9ncmVzcyAoYHJlZ19vb2JgKSwgbGF0ZXJhbCBtYXJnaW4gKGByZWdfbGF0YCksIGFuZCBzaWduZWQgbGF0ZXJhbCBvZmZzZXQgKGByZWdfc2lnbmVkX2xhdGApIHdpdGggMzktZGltIGNhdXNhbC9sb29rYWhlYWQgT09GIG1ldGEtZmVhdHVyZXMuCiAgIC0gKipTdGFnZSAyKio6IERpc2NyZXRlLXRpbWUgc3Vydml2YWwgaGF6YXJkIGFuZCBjb25kaXRpb25hbCBsb2NhbGl6ZXIgZGVjb2RlZCB2aWEgYW4gTDEtb3B0aW1hbCBjb25kaXRpb25hbC1tZWRpYW4gcHJlZml4IGN1dC4KICAgLSAqKlN0YWdlIDMqKjogQ2FsaWJyYXRlZCBMaWdodEdCTSArIEwyIExvZ2lzdGljIFJlZ3Jlc3Npb24gZW5zZW1ibGUgcm9hZC1sZXZlbCBmYWlsdXJlIGdhdGUuCjMuICoqUHJldHJhaW5lZCArIEJvdW5kZWQgT25saW5lIEFkYXB0YXRpb24qKjogU2hpcHMgd2l0aCBhIGNvbXBhY3QgYDIuODcgTUJgIG9mZmxpbmUgcHJldHJhaW5lZCBtb2RlbCAoYGxhbmVjdXQyN19wcmV0cmFpbmVkX3YyLnBrbC5nemAsIHRyYWluZWQgYWNyb3NzIDkgU2Vuc29EYXQgY2FtcGFpZ25zIC8gOCwzMjIgcmVhbCBCZWFtTkcudGVjaCBleGVjdXRpb25zLCBzdHJpY3RseSBkaXNqb2ludCBmcm9tIGhlbGQtb3V0IHRlc3Qgc2V0cykgYW5kIGFkYXB0cyBjb29wZXJhdGl2ZWx5IHdpdGhpbiB0aGUgYEluaXRpYWxpemVgIGdSUEMgc3RyZWFtICh+OS43cyBmb3IgMzAwIGV4ZWN1dGlvbnMpIHVzaW5nIGV4YWN0IFNoYXBlbHkgT09CIG9yYWNsZSB0YXJnZXRzIChgb29iID0gMC41YCkuCgojIyBWZXJpZmllZCBCbGluZCBFdmFsdWF0aW9uIChgbXRfc2V0XzdfKmAsIDIsODY0IFVuc2VlbiBFeGVjdXRpb25zKQoKfCBDb25maWd1cmF0aW9uIHwgTWluU2NvcmUgfCBGMSB8IFJPQy1BVUMgfCBUUC1NQUUgKHB0cykgfCBUUC1NZWRBRSAocHRzKSB8IEA1IHB0cyB8IEAxMCBwdHMgfAp8IDotLS0gfCAtLS06IHwgLS0tOiB8IC0tLTogfCAtLS06IHwgLS0tOiB8IC0tLTogfCAtLS06IHwKfCBPZmZpY2lhbCBSYW5kb21CYXNlbGluZSB8IDAuMjI5OCB8IDAuNTAxOCB8IOKAlCB8IDYyLjk4IHwgNTUuMCB8IDYuMyUgfCAxMi4wJSB8CnwgTWF4Q3VydmF0dXJlIEhldXJpc3RpYyB8IDAuNDM4NiB8IDAuNTI4NyB8IOKAlCB8IDM3LjQwIHwgMjAuMCB8IDIwLjklIHwgMzMuNyUgfAp8ICoqTGFuZUN1dDI3IHYyICg5YyBaZXJvLVNob3QpKiogfCAqKjAuNzg3NSoqIHwgMC42ODMwIHwgKiowLjg2NjkqKiB8ICoqOC4wMSoqIHwgKioyLjAqKiB8ICoqODMuMyUqKiB8ICoqOTAuMCUqKiB8CnwgKipMYW5lQ3V0MjcgdjIgKFdhcm1PbmxpbmUgMy1mb2xkIENWKSoqIHwgMC43ODU0IHwgKiowLjcwMDgqKiB8IDAuODY2OSB8IDguNTUgfCAqKjIuMCoqIHwgODIuMCUgfCA4OC45JSB8CgojIyBRdWlja3N0YXJ0IChEb2NrZXIgJiBMb2NhbCkKCiMjIyBEb2NrZXIgKFJlY29tbWVuZGVkKQpgYGBiYXNoCmRvY2tlciBidWlsZCAtdCBsYW5lY3V0Mjc6aWNzdDIwMjcgLgpkb2NrZXIgcnVuIC0tcm0gLXAgNTAwNTE6NTAwNTEgbGFuZWN1dDI3Omljc3QyMDI3CmBgYAoKIyMjIExvY2FsIFB5dGhvbiAzLjEzCmBgYGJhc2gKcGlwIGluc3RhbGwgLXIgcmVxdWlyZW1lbnRzLnR4dApweXRob24gbWFpbi5weSAtLXBvcnQgNTAwNTEKYGBgCgpUaGUgZ1JQQyBzZXJ2ZXIgbGlzdGVucyBvbiBgWzo6XTo1MDA1MWAgYnkgZGVmYXVsdCAoY29uZmlndXJhYmxlIHZpYSBgLS1wb3J0YCBvciBgTEFORUNVVDI3X1BPUlRgKSBhbmQgaW1wbGVtZW50cyBgTmFtZWAsIGBJbml0aWFsaXplYCwgYW5kIGBNaW5pbWl6ZWAgZnJvbSBgaW50ZXJmYWNlXzIwMjcucHJvdG9gLgoKIyMgTGljZW5zZQoKTUlUIExpY2Vuc2Ug4oCUIHNlZSBgTElDRU5TRS5tZGAuCg==
+# LaneCut27 — IEEE ICST 2027 SDC Testing Competition (Intra-Scenario Test Case Minimization)
+
+**LaneCut27** is an offline, deterministic, physics-guided discrete-time survival and localization minimizer for the IEEE ICST 2027 Self-Driving Car (SDC) Testing Competition (`tools/minimizers/interface_2027.proto`).
+
+## Architecture Overview
+
+1. **Vectorized Road Physics & Official Geometry Features (`lanecut27/physics.py`)**: Extracts 112 arc-length physical and dual-regime kinematic features per road point, explicitly incorporating BeamNG.tech right-lane inside radius tightening (`R - 2.5m`), curvature-speed buildup with ~7m execution lag, and the official axis-aligned `2m x 2m` vehicle box orientation width (`|cos θ| + |sin θ|`).
+2. **3-Head Dense Trajectory Surrogate + Discrete-Time Survival Localizer (`lanecut27/model.py`)**:
+   - **Stage 1**: Three LightGBM regressors predict per-point dense out-of-bounds progress (`reg_oob`), lateral margin (`reg_lat`), and signed lateral offset (`reg_signed_lat`) with 39-dim causal/lookahead OOF meta-features.
+   - **Stage 2**: Discrete-time survival hazard and conditional localizer decoded via an L1-optimal conditional-median prefix cut.
+   - **Stage 3**: Calibrated LightGBM + L2 Logistic Regression ensemble road-level failure gate.
+3. **Pretrained + Bounded Online Adaptation**: Ships with a compact `2.87 MB` offline pretrained model (`lanecut27_pretrained_v2.pkl.gz`, trained across 9 SensoDat campaigns / 8,322 real BeamNG.tech executions, strictly disjoint from held-out test sets) and adapts cooperatively within the `Initialize` gRPC stream (~9.7s for 300 executions) using exact Shapely OOB oracle targets (`oob = 0.5`).
+
+## Verified Blind Evaluation (`mt_set_7_*`, 2,864 Unseen Executions)
+
+| Configuration | MinScore | F1 | ROC-AUC | TP-MAE (pts) | TP-MedAE (pts) | @5 pts | @10 pts |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Official RandomBaseline | 0.2298 | 0.5018 | — | 62.98 | 55.0 | 6.3% | 12.0% |
+| MaxCurvature Heuristic | 0.4386 | 0.5287 | — | 37.40 | 20.0 | 20.9% | 33.7% |
+| **LaneCut27 v2 (9c Zero-Shot)** | **0.7875** | 0.6830 | **0.8669** | **8.01** | **2.0** | **83.3%** | **90.0%** |
+| **LaneCut27 v2 (WarmOnline 3-fold CV)** | 0.7854 | **0.7008** | 0.8669 | 8.55 | **2.0** | 82.0% | 88.9% |
+
+## Quickstart (Docker & Local)
+
+### Docker (Recommended)
+```bash
+docker build -t lanecut27:icst2027 .
+docker run --rm -p 50051:50051 lanecut27:icst2027
+```
+
+### Local Python 3.13
+```bash
+pip install -r requirements.txt
+python main.py --port 50051
+```
+
+The gRPC server listens on `[::]:50051` by default (configurable via `--port` or `LANECUT27_PORT`) and implements `Name`, `Initialize`, and `Minimize` from `interface_2027.proto`.
+
+## License
+
+MIT License — see `LICENSE.md`.

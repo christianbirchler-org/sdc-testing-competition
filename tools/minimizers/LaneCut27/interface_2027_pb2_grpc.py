@@ -1,1 +1,183 @@
-IyBHZW5lcmF0ZWQgYnkgdGhlIGdSUEMgUHl0aG9uIHByb3RvY29sIGNvbXBpbGVyIHBsdWdpbi4gRE8gTk9UIEVESVQhDQoiIiJDbGllbnQgYW5kIHNlcnZlciBjbGFzc2VzIGNvcnJlc3BvbmRpbmcgdG8gcHJvdG9idWYtZGVmaW5lZCBzZXJ2aWNlcy4iIiINCmltcG9ydCBncnBjDQppbXBvcnQgd2FybmluZ3MNCg0KaW1wb3J0IGludGVyZmFjZV8yMDI3X3BiMiBhcyBpbnRlcmZhY2VfXzIwMjdfX3BiMg0KDQpHUlBDX0dFTkVSQVRFRF9WRVJTSU9OID0gJzEuODUuMCcNCkdSUENfVkVSU0lPTiA9IGdycGMuX192ZXJzaW9uX18NCl92ZXJzaW9uX25vdF9zdXBwb3J0ZWQgPSBGYWxzZQ0KDQp0cnk6DQogICAgZnJvbSBncnBjLl91dGlsaXRpZXMgaW1wb3J0IGZpcnN0X3ZlcnNpb25faXNfbG93ZXINCiAgICBfdmVyc2lvbl9ub3Rfc3VwcG9ydGVkID0gZmlyc3RfdmVyc2lvbl9pc19sb3dlcihHUlBDX1ZFUlNJT04sIEdSUENfR0VORVJBVEVEX1ZFUlNJT04pDQpleGNlcHQgSW1wb3J0RXJyb3I6DQogICAgX3ZlcnNpb25fbm90X3N1cHBvcnRlZCA9IFRydWUNCg0KaWYgX3ZlcnNpb25fbm90X3N1cHBvcnRlZDoNCiAgICByYWlzZSBSdW50aW1lRXJyb3IoDQogICAgICAgIGYnVGhlIGdycGMgcGFja2FnZSBpbnN0YWxsZWQgaXMgYXQgdmVyc2lvbiB7R1JQQ19WRVJTSU9OfSwnDQogICAgICAgICsgJyBidXQgdGhlIGdlbmVyYXRlZCBjb2RlIGluIGludGVyZmFjZV8yMDI3X3BiMl9ncnBjLnB5IGRlcGVuZHMgb24nDQogICAgICAgICsgZicgZ3JwY2lvPj17R1JQQ19HRU5FUkFURURfVkVSU0lPTn0uJw0KICAgICAgICArIGYnIFBsZWFzZSB1cGdyYWRlIHlvdXIgZ3JwYyBtb2R1bGUgdG8gZ3JwY2lvPj17R1JQQ19HRU5FUkFURURfVkVSU0lPTn0nDQogICAgICAgICsgZicgb3IgZG93bmdyYWRlIHlvdXIgZ2VuZXJhdGVkIGNvZGUgdXNpbmcgZ3JwY2lvLXRvb2xzPD17R1JQQ19WRVJTSU9OfS4nDQogICAgKQ0KDQoNCmNsYXNzIENvbXBldGl0aW9uVG9vbFN0dWI6DQogICAgIiIiTWlzc2luZyBhc3NvY2lhdGVkIGRvY3VtZW50YXRpb24gY29tbWVudCBpbiAucHJvdG8gZmlsZS4iIiINCg0KICAgIGRlZiBfX2luaXRfXyhzZWxmLCBjaGFubmVsKToNCiAgICAgICAgIiIiQ29uc3RydWN0b3IuDQoNCiAgICAgICAgQXJnczoNCiAgICAgICAgICAgIGNoYW5uZWw6IEEgZ3JwYy5DaGFubmVsLg0KICAgICAgICAiIiINCiAgICAgICAgc2VsZi5OYW1lID0gY2hhbm5lbC51bmFyeV91bmFyeSgNCiAgICAgICAgICAgICAgICAnL0NvbXBldGl0aW9uVG9vbC9OYW1lJywNCiAgICAgICAgICAgICAgICByZXF1ZXN0X3NlcmlhbGl6ZXI9aW50ZXJmYWNlX18yMDI3X19wYjIuRW1wdHkuU2VyaWFsaXplVG9TdHJpbmcsDQogICAgICAgICAgICAgICAgcmVzcG9uc2VfZGVzZXJpYWxpemVyPWludGVyZmFjZV9fMjAyN19fcGIyLk5hbWVSZXBseS5Gcm9tU3RyaW5nLA0KICAgICAgICAgICAgICAgIF9yZWdpc3RlcmVkX21ldGhvZD1UcnVlKQ0KICAgICAgICBzZWxmLkluaXRpYWxpemUgPSBjaGFubmVsLnN0cmVhbV91bmFyeSgNCiAgICAgICAgICAgICAgICAnL0NvbXBldGl0aW9uVG9vbC9Jbml0aWFsaXplJywNCiAgICAgICAgICAgICAgICByZXF1ZXN0X3NlcmlhbGl6ZXI9aW50ZXJmYWNlX18yMDI3X19wYjIuU0RDVGVzdEV4ZWN1dGlvbi5TZXJpYWxpemVUb1N0cmluZywNCiAgICAgICAgICAgICAgICByZXNwb25zZV9kZXNlcmlhbGl6ZXI9aW50ZXJmYWNlX18yMDI3X19wYjIuSW5pdGlhbGl6YXRpb25SZXBseS5Gcm9tU3RyaW5nLA0KICAgICAgICAgICAgICAgIF9yZWdpc3RlcmVkX21ldGhvZD1UcnVlKQ0KICAgICAgICBzZWxmLk1pbmltaXplID0gY2hhbm5lbC51bmFyeV91bmFyeSgNCiAgICAgICAgICAgICAgICAnL0NvbXBldGl0aW9uVG9vbC9NaW5pbWl6ZScsDQogICAgICAgICAgICAgICAgcmVxdWVzdF9zZXJpYWxpemVyPWludGVyZmFjZV9fMjAyN19fcGIyLlNEQ1Rlc3RDYXNlLlNlcmlhbGl6ZVRvU3RyaW5nLA0KICAgICAgICAgICAgICAgIHJlc3BvbnNlX2Rlc2VyaWFsaXplcj1pbnRlcmZhY2VfXzIwMjdfX3BiMi5NaW5pbWl6YXRpb25SZXBseS5Gcm9tU3RyaW5nLA0KICAgICAgICAgICAgICAgIF9yZWdpc3RlcmVkX21ldGhvZD1UcnVlKQ0KDQoNCmNsYXNzIENvbXBldGl0aW9uVG9vbFNlcnZpY2VyOg0KICAgICIiIk1pc3NpbmcgYXNzb2NpYXRlZCBkb2N1bWVudGF0aW9uIGNvbW1lbnQgaW4gLnByb3RvIGZpbGUuIiIiDQoNCiAgICBkZWYgTmFtZShzZWxmLCByZXF1ZXN0LCBjb250ZXh0KToNCiAgICAgICAgIiIiTWlzc2luZyBhc3NvY2lhdGVkIGRvY3VtZW50YXRpb24gY29tbWVudCBpbiAucHJvdG8gZmlsZS4iIiINCiAgICAgICAgY29udGV4dC5zZXRfY29kZShncnBjLlN0YXR1c0NvZGUuVU5JTVBMRU1FTlRFRCkNCiAgICAgICAgY29udGV4dC5zZXRfZGV0YWlscygnTWV0aG9kIG5vdCBpbXBsZW1lbnRlZCEnKQ0KICAgICAgICByYWlzZSBOb3RJbXBsZW1lbnRlZEVycm9yKCdNZXRob2Qgbm90IGltcGxlbWVudGVkIScpDQoNCiAgICBkZWYgSW5pdGlhbGl6ZShzZWxmLCByZXF1ZXN0X2l0ZXJhdG9yLCBjb250ZXh0KToNCiAgICAgICAgIiIiTWlzc2luZyBhc3NvY2lhdGVkIGRvY3VtZW50YXRpb24gY29tbWVudCBpbiAucHJvdG8gZmlsZS4iIiINCiAgICAgICAgY29udGV4dC5zZXRfY29kZShncnBjLlN0YXR1c0NvZGUuVU5JTVBMRU1FTlRFRCkNCiAgICAgICAgY29udGV4dC5zZXRfZGV0YWlscygnTWV0aG9kIG5vdCBpbXBsZW1lbnRlZCEnKQ0KICAgICAgICByYWlzZSBOb3RJbXBsZW1lbnRlZEVycm9yKCdNZXRob2Qgbm90IGltcGxlbWVudGVkIScpDQoNCiAgICBkZWYgTWluaW1pemUoc2VsZiwgcmVxdWVzdCwgY29udGV4dCk6DQogICAgICAgICIiIk1pc3NpbmcgYXNzb2NpYXRlZCBkb2N1bWVudGF0aW9uIGNvbW1lbnQgaW4gLnByb3RvIGZpbGUuIiIiDQogICAgICAgIGNvbnRleHQuc2V0X2NvZGUoZ3JwYy5TdGF0dXNDb2RlLlVOSU1QTEVNRU5URUQpDQogICAgICAgIGNvbnRleHQuc2V0X2RldGFpbHMoJ01ldGhvZCBub3QgaW1wbGVtZW50ZWQhJykNCiAgICAgICAgcmFpc2UgTm90SW1wbGVtZW50ZWRFcnJvcignTWV0aG9kIG5vdCBpbXBsZW1lbnRlZCEnKQ0KDQoNCmRlZiBhZGRfQ29tcGV0aXRpb25Ub29sU2VydmljZXJfdG9fc2VydmVyKHNlcnZpY2VyLCBzZXJ2ZXIpOg0KICAgIHJwY19tZXRob2RfaGFuZGxlcnMgPSB7DQogICAgICAgICAgICAnTmFtZSc6IGdycGMudW5hcnlfdW5hcnlfcnBjX21ldGhvZF9oYW5kbGVyKA0KICAgICAgICAgICAgICAgICAgICBzZXJ2aWNlci5OYW1lLA0KICAgICAgICAgICAgICAgICAgICByZXF1ZXN0X2Rlc2VyaWFsaXplcj1pbnRlcmZhY2VfXzIwMjdfX3BiMi5FbXB0eS5Gcm9tU3RyaW5nLA0KICAgICAgICAgICAgICAgICAgICByZXNwb25zZV9zZXJpYWxpemVyPWludGVyZmFjZV9fMjAyN19fcGIyLk5hbWVSZXBseS5TZXJpYWxpemVUb1N0cmluZywNCiAgICAgICAgICAgICksDQogICAgICAgICAgICAnSW5pdGlhbGl6ZSc6IGdycGMuc3RyZWFtX3VuYXJ5X3JwY19tZXRob2RfaGFuZGxlcigNCiAgICAgICAgICAgICAgICAgICAgc2VydmljZXIuSW5pdGlhbGl6ZSwNCiAgICAgICAgICAgICAgICAgICAgcmVxdWVzdF9kZXNlcmlhbGl6ZXI9aW50ZXJmYWNlX18yMDI3X19wYjIuU0RDVGVzdEV4ZWN1dGlvbi5Gcm9tU3RyaW5nLA0KICAgICAgICAgICAgICAgICAgICByZXNwb25zZV9zZXJpYWxpemVyPWludGVyZmFjZV9fMjAyN19fcGIyLkluaXRpYWxpemF0aW9uUmVwbHkuU2VyaWFsaXplVG9TdHJpbmcsDQogICAgICAgICAgICApLA0KICAgICAgICAgICAgJ01pbmltaXplJzogZ3JwYy51bmFyeV91bmFyeV9ycGNfbWV0aG9kX2hhbmRsZXIoDQogICAgICAgICAgICAgICAgICAgIHNlcnZpY2VyLk1pbmltaXplLA0KICAgICAgICAgICAgICAgICAgICByZXF1ZXN0X2Rlc2VyaWFsaXplcj1pbnRlcmZhY2VfXzIwMjdfX3BiMi5TRENUZXN0Q2FzZS5Gcm9tU3RyaW5nLA0KICAgICAgICAgICAgICAgICAgICByZXNwb25zZV9zZXJpYWxpemVyPWludGVyZmFjZV9fMjAyN19fcGIyLk1pbmltaXphdGlvblJlcGx5LlNlcmlhbGl6ZVRvU3RyaW5nLA0KICAgICAgICAgICAgKSwNCiAgICB9DQogICAgZ2VuZXJpY19oYW5kbGVyID0gZ3JwYy5tZXRob2RfaGFuZGxlcnNfZ2VuZXJpY19oYW5kbGVyKA0KICAgICAgICAgICAgJ0NvbXBldGl0aW9uVG9vbCcsIHJwY19tZXRob2RfaGFuZGxlcnMpDQogICAgc2VydmVyLmFkZF9nZW5lcmljX3JwY19oYW5kbGVycygoZ2VuZXJpY19oYW5kbGVyLCkpDQogICAgc2VydmVyLmFkZF9yZWdpc3RlcmVkX21ldGhvZF9oYW5kbGVycygnQ29tcGV0aXRpb25Ub29sJywgcnBjX21ldGhvZF9oYW5kbGVycykNCg0KDQogIyBUaGlzIGNsYXNzIGlzIHBhcnQgb2YgYW4gRVhQRVJJTUVOVEFMIEFQSS4NCmNsYXNzIENvbXBldGl0aW9uVG9vbDoNCiAgICAiIiJNaXNzaW5nIGFzc29jaWF0ZWQgZG9jdW1lbnRhdGlvbiBjb21tZW50IGluIC5wcm90byBmaWxlLiIiIg0KDQogICAgQHN0YXRpY21ldGhvZA0KICAgIGRlZiBOYW1lKHJlcXVlc3QsDQogICAgICAgICAgICB0YXJnZXQsDQogICAgICAgICAgICBvcHRpb25zPSgpLA0KICAgICAgICAgICAgY2hhbm5lbF9jcmVkZW50aWFscz1Ob25lLA0KICAgICAgICAgICAgY2FsbF9jcmVkZW50aWFscz1Ob25lLA0KICAgICAgICAgICAgaW5zZWN1cmU9RmFsc2UsDQogICAgICAgICAgICBjb21wcmVzc2lvbj1Ob25lLA0KICAgICAgICAgICAgd2FpdF9mb3JfcmVhZHk9Tm9uZSwNCiAgICAgICAgICAgIHRpbWVvdXQ9Tm9uZSwNCiAgICAgICAgICAgIG1ldGFkYXRhPU5vbmUpOg0KICAgICAgICByZXR1cm4gZ3JwYy5leHBlcmltZW50YWwudW5hcnlfdW5hcnkoDQogICAgICAgICAgICByZXF1ZXN0LA0KICAgICAgICAgICAgdGFyZ2V0LA0KICAgICAgICAgICAgJy9Db21wZXRpdGlvblRvb2wvTmFtZScsDQogICAgICAgICAgICBpbnRlcmZhY2VfXzIwMjdfX3BiMi5FbXB0eS5TZXJpYWxpemVUb1N0cmluZywNCiAgICAgICAgICAgIGludGVyZmFjZV9fMjAyN19fcGIyLk5hbWVSZXBseS5Gcm9tU3RyaW5nLA0KICAgICAgICAgICAgb3B0aW9ucywNCiAgICAgICAgICAgIGNoYW5uZWxfY3JlZGVudGlhbHMsDQogICAgICAgICAgICBpbnNlY3VyZSwNCiAgICAgICAgICAgIGNhbGxfY3JlZGVudGlhbHMsDQogICAgICAgICAgICBjb21wcmVzc2lvbiwNCiAgICAgICAgICAgIHdhaXRfZm9yX3JlYWR5LA0KICAgICAgICAgICAgdGltZW91dCwNCiAgICAgICAgICAgIG1ldGFkYXRhLA0KICAgICAgICAgICAgX3JlZ2lzdGVyZWRfbWV0aG9kPVRydWUpDQoNCiAgICBAc3RhdGljbWV0aG9kDQogICAgZGVmIEluaXRpYWxpemUocmVxdWVzdF9pdGVyYXRvciwNCiAgICAgICAgICAgIHRhcmdldCwNCiAgICAgICAgICAgIG9wdGlvbnM9KCksDQogICAgICAgICAgICBjaGFubmVsX2NyZWRlbnRpYWxzPU5vbmUsDQogICAgICAgICAgICBjYWxsX2NyZWRlbnRpYWxzPU5vbmUsDQogICAgICAgICAgICBpbnNlY3VyZT1GYWxzZSwNCiAgICAgICAgICAgIGNvbXByZXNzaW9uPU5vbmUsDQogICAgICAgICAgICB3YWl0X2Zvcl9yZWFkeT1Ob25lLA0KICAgICAgICAgICAgdGltZW91dD1Ob25lLA0KICAgICAgICAgICAgbWV0YWRhdGE9Tm9uZSk6DQogICAgICAgIHJldHVybiBncnBjLmV4cGVyaW1lbnRhbC5zdHJlYW1fdW5hcnkoDQogICAgICAgICAgICByZXF1ZXN0X2l0ZXJhdG9yLA0KICAgICAgICAgICAgdGFyZ2V0LA0KICAgICAgICAgICAgJy9Db21wZXRpdGlvblRvb2wvSW5pdGlhbGl6ZScsDQogICAgICAgICAgICBpbnRlcmZhY2VfXzIwMjdfX3BiMi5TRENUZXN0RXhlY3V0aW9uLlNlcmlhbGl6ZVRvU3RyaW5nLA0KICAgICAgICAgICAgaW50ZXJmYWNlX18yMDI3X19wYjIuSW5pdGlhbGl6YXRpb25SZXBseS5Gcm9tU3RyaW5nLA0KICAgICAgICAgICAgb3B0aW9ucywNCiAgICAgICAgICAgIGNoYW5uZWxfY3JlZGVudGlhbHMsDQogICAgICAgICAgICBpbnNlY3VyZSwNCiAgICAgICAgICAgIGNhbGxfY3JlZGVudGlhbHMsDQogICAgICAgICAgICBjb21wcmVzc2lvbiwNCiAgICAgICAgICAgIHdhaXRfZm9yX3JlYWR5LA0KICAgICAgICAgICAgdGltZW91dCwNCiAgICAgICAgICAgIG1ldGFkYXRhLA0KICAgICAgICAgICAgX3JlZ2lzdGVyZWRfbWV0aG9kPVRydWUpDQoNCiAgICBAc3RhdGljbWV0aG9kDQogICAgZGVmIE1pbmltaXplKHJlcXVlc3QsDQogICAgICAgICAgICB0YXJnZXQsDQogICAgICAgICAgICBvcHRpb25zPSgpLA0KICAgICAgICAgICAgY2hhbm5lbF9jcmVkZW50aWFscz1Ob25lLA0KICAgICAgICAgICAgY2FsbF9jcmVkZW50aWFscz1Ob25lLA0KICAgICAgICAgICAgaW5zZWN1cmU9RmFsc2UsDQogICAgICAgICAgICBjb21wcmVzc2lvbj1Ob25lLA0KICAgICAgICAgICAgd2FpdF9mb3JfcmVhZHk9Tm9uZSwNCiAgICAgICAgICAgIHRpbWVvdXQ9Tm9uZSwNCiAgICAgICAgICAgIG1ldGFkYXRhPU5vbmUpOg0KICAgICAgICByZXR1cm4gZ3JwYy5leHBlcmltZW50YWwudW5hcnlfdW5hcnkoDQogICAgICAgICAgICByZXF1ZXN0LA0KICAgICAgICAgICAgdGFyZ2V0LA0KICAgICAgICAgICAgJy9Db21wZXRpdGlvblRvb2wvTWluaW1pemUnLA0KICAgICAgICAgICAgaW50ZXJmYWNlX18yMDI3X19wYjIuU0RDVGVzdENhc2UuU2VyaWFsaXplVG9TdHJpbmcsDQogICAgICAgICAgICBpbnRlcmZhY2VfXzIwMjdfX3BiMi5NaW5pbWl6YXRpb25SZXBseS5Gcm9tU3RyaW5nLA0KICAgICAgICAgICAgb3B0aW9ucywNCiAgICAgICAgICAgIGNoYW5uZWxfY3JlZGVudGlhbHMsDQogICAgICAgICAgICBpbnNlY3VyZSwNCiAgICAgICAgICAgIGNhbGxfY3JlZGVudGlhbHMsDQogICAgICAgICAgICBjb21wcmVzc2lvbiwNCiAgICAgICAgICAgIHdhaXRfZm9yX3JlYWR5LA0KICAgICAgICAgICAgdGltZW91dCwNCiAgICAgICAgICAgIG1ldGFkYXRhLA0KICAgICAgICAgICAgX3JlZ2lzdGVyZWRfbWV0aG9kPVRydWUpDQo=
+# Generated by the gRPC Python protocol compiler plugin. DO NOT EDIT!
+"""Client and server classes corresponding to protobuf-defined services."""
+import grpc
+import warnings
+
+import interface_2027_pb2 as interface__2027__pb2
+
+GRPC_GENERATED_VERSION = '1.85.0'
+GRPC_VERSION = grpc.__version__
+_version_not_supported = False
+
+try:
+    from grpc._utilities import first_version_is_lower
+    _version_not_supported = first_version_is_lower(GRPC_VERSION, GRPC_GENERATED_VERSION)
+except ImportError:
+    _version_not_supported = True
+
+if _version_not_supported:
+    raise RuntimeError(
+        f'The grpc package installed is at version {GRPC_VERSION},'
+        + ' but the generated code in interface_2027_pb2_grpc.py depends on'
+        + f' grpcio>={GRPC_GENERATED_VERSION}.'
+        + f' Please upgrade your grpc module to grpcio>={GRPC_GENERATED_VERSION}'
+        + f' or downgrade your generated code using grpcio-tools<={GRPC_VERSION}.'
+    )
+
+
+class CompetitionToolStub:
+    """Missing associated documentation comment in .proto file."""
+
+    def __init__(self, channel):
+        """Constructor.
+
+        Args:
+            channel: A grpc.Channel.
+        """
+        self.Name = channel.unary_unary(
+                '/CompetitionTool/Name',
+                request_serializer=interface__2027__pb2.Empty.SerializeToString,
+                response_deserializer=interface__2027__pb2.NameReply.FromString,
+                _registered_method=True)
+        self.Initialize = channel.stream_unary(
+                '/CompetitionTool/Initialize',
+                request_serializer=interface__2027__pb2.SDCTestExecution.SerializeToString,
+                response_deserializer=interface__2027__pb2.InitializationReply.FromString,
+                _registered_method=True)
+        self.Minimize = channel.unary_unary(
+                '/CompetitionTool/Minimize',
+                request_serializer=interface__2027__pb2.SDCTestCase.SerializeToString,
+                response_deserializer=interface__2027__pb2.MinimizationReply.FromString,
+                _registered_method=True)
+
+
+class CompetitionToolServicer:
+    """Missing associated documentation comment in .proto file."""
+
+    def Name(self, request, context):
+        """Missing associated documentation comment in .proto file."""
+        context.set_code(grpc.StatusCode.UNIMPLEMENTED)
+        context.set_details('Method not implemented!')
+        raise NotImplementedError('Method not implemented!')
+
+    def Initialize(self, request_iterator, context):
+        """Missing associated documentation comment in .proto file."""
+        context.set_code(grpc.StatusCode.UNIMPLEMENTED)
+        context.set_details('Method not implemented!')
+        raise NotImplementedError('Method not implemented!')
+
+    def Minimize(self, request, context):
+        """Missing associated documentation comment in .proto file."""
+        context.set_code(grpc.StatusCode.UNIMPLEMENTED)
+        context.set_details('Method not implemented!')
+        raise NotImplementedError('Method not implemented!')
+
+
+def add_CompetitionToolServicer_to_server(servicer, server):
+    rpc_method_handlers = {
+            'Name': grpc.unary_unary_rpc_method_handler(
+                    servicer.Name,
+                    request_deserializer=interface__2027__pb2.Empty.FromString,
+                    response_serializer=interface__2027__pb2.NameReply.SerializeToString,
+            ),
+            'Initialize': grpc.stream_unary_rpc_method_handler(
+                    servicer.Initialize,
+                    request_deserializer=interface__2027__pb2.SDCTestExecution.FromString,
+                    response_serializer=interface__2027__pb2.InitializationReply.SerializeToString,
+            ),
+            'Minimize': grpc.unary_unary_rpc_method_handler(
+                    servicer.Minimize,
+                    request_deserializer=interface__2027__pb2.SDCTestCase.FromString,
+                    response_serializer=interface__2027__pb2.MinimizationReply.SerializeToString,
+            ),
+    }
+    generic_handler = grpc.method_handlers_generic_handler(
+            'CompetitionTool', rpc_method_handlers)
+    server.add_generic_rpc_handlers((generic_handler,))
+    server.add_registered_method_handlers('CompetitionTool', rpc_method_handlers)
+
+
+ # This class is part of an EXPERIMENTAL API.
+class CompetitionTool:
+    """Missing associated documentation comment in .proto file."""
+
+    @staticmethod
+    def Name(request,
+            target,
+            options=(),
+            channel_credentials=None,
+            call_credentials=None,
+            insecure=False,
+            compression=None,
+            wait_for_ready=None,
+            timeout=None,
+            metadata=None):
+        return grpc.experimental.unary_unary(
+            request,
+            target,
+            '/CompetitionTool/Name',
+            interface__2027__pb2.Empty.SerializeToString,
+            interface__2027__pb2.NameReply.FromString,
+            options,
+            channel_credentials,
+            insecure,
+            call_credentials,
+            compression,
+            wait_for_ready,
+            timeout,
+            metadata,
+            _registered_method=True)
+
+    @staticmethod
+    def Initialize(request_iterator,
+            target,
+            options=(),
+            channel_credentials=None,
+            call_credentials=None,
+            insecure=False,
+            compression=None,
+            wait_for_ready=None,
+            timeout=None,
+            metadata=None):
+        return grpc.experimental.stream_unary(
+            request_iterator,
+            target,
+            '/CompetitionTool/Initialize',
+            interface__2027__pb2.SDCTestExecution.SerializeToString,
+            interface__2027__pb2.InitializationReply.FromString,
+            options,
+            channel_credentials,
+            insecure,
+            call_credentials,
+            compression,
+            wait_for_ready,
+            timeout,
+            metadata,
+            _registered_method=True)
+
+    @staticmethod
+    def Minimize(request,
+            target,
+            options=(),
+            channel_credentials=None,
+            call_credentials=None,
+            insecure=False,
+            compression=None,
+            wait_for_ready=None,
+            timeout=None,
+            metadata=None):
+        return grpc.experimental.unary_unary(
+            request,
+            target,
+            '/CompetitionTool/Minimize',
+            interface__2027__pb2.SDCTestCase.SerializeToString,
+            interface__2027__pb2.MinimizationReply.FromString,
+            options,
+            channel_credentials,
+            insecure,
+            call_credentials,
+            compression,
+            wait_for_ready,
+            timeout,
+            metadata,
+            _registered_method=True)

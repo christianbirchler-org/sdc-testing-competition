@@ -1,1 +1,15 @@
-RlJPTSBweXRob246My4xMy1zbGltCgpXT1JLRElSIC9hcHAKClJVTiBhcHQtZ2V0IHVwZGF0ZSAmJiBhcHQtZ2V0IGluc3RhbGwgLXkgLS1uby1pbnN0YWxsLXJlY29tbWVuZHMgbGliZ29tcDEgXAogICAgJiYgcm0gLXJmIC92YXIvbGliL2FwdC9saXN0cy8qCgpDT1BZIHJlcXVpcmVtZW50cy50eHQgLgpSVU4gcGlwIGluc3RhbGwgLS1uby1jYWNoZS1kaXIgLXIgcmVxdWlyZW1lbnRzLnR4dAoKQ09QWSAuIC4KCkVYUE9TRSA1MDA1MQoKRU5UUllQT0lOVCBbInB5dGhvbiIsICJtYWluLnB5Il0K
+FROM python:3.13-slim
+
+WORKDIR /app
+
+RUN apt-get update && apt-get install -y --no-install-recommends libgomp1 \
+    && rm -rf /var/lib/apt/lists/*
+
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
+
+COPY . .
+
+EXPOSE 50051
+
+ENTRYPOINT ["python", "main.py"]
